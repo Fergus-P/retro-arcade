@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Snake • Retro Arcade</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+
+</head>
+<body>
+  <div id="rotateOverlay" aria-hidden="true">
+    <div class="box">
+      <h3>Rotate your device</h3>
+      <p>This arcade is designed for <b>landscape</b> play. Please rotate your phone/tablet for the best experience.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>SNAKE</h1>
+          <div class="sub">On-screen D-pad + keyboard • gets faster</div>
+        </div>
+      </div>
+      <div class="pill">
+        <a class="btn" href="../index.html">⬅ HOME</a>
+        <label class="toggle" title="Sound effects">
+          <input id="sfxToggle" type="checkbox" />
+          SFX
+        </label>
+      </div>
+    </div>
+
+    
+<div class="card">
+  <div class="hd">
+    <h2>Play</h2>
+    <div class="small">On-screen + keyboard • Speed increases over time</div>
+  </div>
+  <div class="bd">
+    <div class="row">
+      <button id="startBtn">START / RESTART</button>
+      <button id="pauseBtn">PAUSE</button>
+    </div>
+
+    <div class="hr"></div>
+
+    <div class="game-wrap">
+      <div class="panel">
+        <div class="ph">Snake</div>
+        <div class="pb">
+          <canvas id="cv" width="480" height="480"></canvas>
+          <div class="hr"></div>
+          <div class="dpad" aria-label="Snake controls">
+            <div class="empty"></div>
+            <button data-dir="up">▲</button>
+            <div class="empty"></div>
+
+            <button data-dir="left">◀</button>
+            <button id="tapPause">⏯</button>
+            <button data-dir="right">▶</button>
+
+            <div class="empty"></div>
+            <button data-dir="down">▼</button>
+            <div class="empty"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="ph">Stats</div>
+        <div class="pb stack">
+          <div class="row small">
+            <div><b>Score:</b> <span id="score">0</span></div>
+            <div><b>Speed:</b> <span id="speed">1.0×</span></div>
+          </div>
+          <div class="notice">
+            Keyboard: <span class="kbd">WASD</span> or <span class="kbd">Arrows</span>.
+          </div>
+          <div class="notice">
+            <b>Best:</b> <span id="bestLine">—</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="footer">Tip: landscape play • SFX toggle • local high scores</div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/snake.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Tetris • Retro Arcade</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+
+</head>
+<body>
+  <div id="rotateOverlay" aria-hidden="true">
+    <div class="box">
+      <h3>Rotate your device</h3>
+      <p>This arcade is designed for <b>landscape</b> play. Please rotate your phone/tablet for the best experience.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>TETRIS</h1>
+          <div class="sub">Classic rules • next-piece preview • no hold</div>
+        </div>
+      </div>
+      <div class="pill">
+        <a class="btn" href="../index.html">⬅ HOME</a>
+        <label class="toggle" title="Sound effects">
+          <input id="sfxToggle" type="checkbox" />
+          SFX
+        </label>
+      </div>
+    </div>
+
+    
+<div class="card">
+  <div class="hd">
+    <h2>Play</h2>
+    <div class="small">Classic rotation + scoring • Next piece preview</div>
+  </div>
+  <div class="bd">
+    <div class="row">
+      <button id="startBtn">START / RESTART</button>
+      <button id="pauseBtn">PAUSE</button>
+    </div>
+
+    <div class="hr"></div>
+
+    <div class="game-wrap">
+      <div class="panel">
+        <div class="ph">Tetris</div>
+        <div class="pb">
+          <canvas id="cv" width="360" height="640"></canvas>
+          <div class="hr"></div>
+          <div class="row" style="justify-content:center;">
+            <button id="btnLeft">◀</button>
+            <button id="btnRot">⟳</button>
+            <button id="btnRight">▶</button>
+            <button id="btnDown">▼</button>
+            <button id="btnDrop">DROP</button>
+          </div>
+          <div class="small" style="margin-top:10px;">
+            Keyboard: <span class="kbd">←</span><span class="kbd">→</span> <span class="kbd">↑</span> rotate <span class="kbd">↓</span> soft drop <span class="kbd">Space</span> hard drop
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="ph">Stats</div>
+        <div class="pb stack">
+          <div class="row small">
+            <div><b>Score:</b> <span id="score">0</span></div>
+            <div><b>Level:</b> <span id="level">1</span></div>
+          </div>
+          <div class="row small">
+            <div><b>Lines:</b> <span id="lines">0</span></div>
+          </div>
+          <div class="panel" style="box-shadow:none;">
+            <div class="ph">Next</div>
+            <div class="pb" style="padding:10px;">
+              <canvas id="next" width="140" height="140"></canvas>
+            </div>
+          </div>
+          <div class="notice">
+            <b>Best:</b> <span id="bestLine">—</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="footer">Tip: landscape play • SFX toggle • local high scores</div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/tetris.js"></script>
+</body>
+</html>

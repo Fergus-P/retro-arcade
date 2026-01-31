@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Minesweeper • Retro Arcade</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+
+</head>
+<body>
+  <div id="rotateOverlay" aria-hidden="true">
+    <div class="box">
+      <h3>Rotate your device</h3>
+      <p>This arcade is designed for <b>landscape</b> play. Please rotate your phone/tablet for the best experience.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>MINESWEEPER</h1>
+          <div class="sub">16×16 / 32×32 / 64×64 • long-press flags</div>
+        </div>
+      </div>
+      <div class="pill">
+        <a class="btn" href="../index.html">⬅ HOME</a>
+        <label class="toggle" title="Sound effects">
+          <input id="sfxToggle" type="checkbox" />
+          SFX
+        </label>
+      </div>
+    </div>
+
+    
+<div class="card">
+  <div class="hd">
+    <h2>Setup</h2>
+    <div class="small">Long-press to flag (mobile) • Right-click flags (desktop)</div>
+  </div>
+  <div class="bd">
+    <div class="row">
+      <label class="small">Difficulty
+        <select id="diffSel">
+          <option value="easy" selected>Easy (16×16)</option>
+          <option value="medium">Medium (32×32)</option>
+          <option value="hard">Hard (64×64)</option>
+        </select>
+      </label>
+      <button id="newBtn">NEW</button>
+      <button id="flagModeBtn" title="Optional: toggle flag mode for touch">FLAG MODE: OFF</button>
+    </div>
+
+    <div class="hr"></div>
+
+    <div class="game-wrap">
+      <div class="panel">
+        <div class="ph">Field</div>
+        <div class="pb">
+          <div class="row small" style="justify-content:space-between;">
+            <div><b>Mines:</b> <span id="mines">0</span></div>
+            <div><b>Flags:</b> <span id="flags">0</span></div>
+            <div><b>Time:</b> <span id="time">0:00</span></div>
+          </div>
+          <div class="hr"></div>
+          <div id="grid" class="ms-grid" aria-label="Minesweeper grid"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="ph">Status</div>
+        <div class="pb stack">
+          <div class="notice">
+            Reveal all safe tiles to win. Numbers show adjacent mines.
+          </div>
+          <div class="notice">
+            <b>Best</b> (this difficulty):<br/>
+            <span id="bestLine">—</span>
+          </div>
+          <div class="notice">
+            Tip: for touch devices, you can also toggle <b>Flag Mode</b> to place flags with a normal tap.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="footer">Tip: landscape play • SFX toggle • local high scores</div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/minesweeper.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Slide Puzzle • Retro Arcade</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+
+</head>
+<body>
+  <div id="rotateOverlay" aria-hidden="true">
+    <div class="box">
+      <h3>Rotate your device</h3>
+      <p>This arcade is designed for <b>landscape</b> play. Please rotate your phone/tablet for the best experience.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>SLIDE PUZZLE</h1>
+          <div class="sub">Choose grid size • numbers or images</div>
+        </div>
+      </div>
+      <div class="pill">
+        <a class="btn" href="../index.html">⬅ HOME</a>
+        <label class="toggle" title="Sound effects">
+          <input id="sfxToggle" type="checkbox" />
+          SFX
+        </label>
+      </div>
+    </div>
+
+    
+<div class="card">
+  <div class="hd">
+    <h2>Setup</h2>
+    <div class="small">Solve the puzzle • Lowest moves wins • Timer included</div>
+  </div>
+  <div class="bd">
+    <div class="row">
+      <label class="small">Grid
+        <select id="sizeSel">
+          <option value="3">3×3</option>
+          <option value="4" selected>4×4</option>
+          <option value="5">5×5</option>
+          <option value="6">6×6</option>
+        </select>
+      </label>
+
+      <label class="small">Mode
+        <select id="modeSel">
+          <option value="numbers" selected>Numbers</option>
+          <option value="preset1">Preset Image 1</option>
+          <option value="preset2">Preset Image 2</option>
+        </select>
+      </label>
+
+      <button id="newBtn">NEW</button>
+      <button id="shuffleBtn">SHUFFLE</button>
+    </div>
+
+    <div class="hr"></div>
+
+    <div class="game-wrap">
+      <div class="panel">
+        <div class="ph">Board</div>
+        <div class="pb">
+          <div id="board" class="sp-grid" aria-label="Slide puzzle board"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="ph">Stats</div>
+        <div class="pb stack">
+          <div class="notice">
+            Tap a tile adjacent to the blank space. On desktop, use <span class="kbd">arrow keys</span> to slide.
+          </div>
+          <div class="row small">
+            <div><b>Moves:</b> <span id="moves">0</span></div>
+            <div><b>Time:</b> <span id="time">0:00</span></div>
+          </div>
+          <div class="notice">
+            <b>Best</b> (this grid/mode):<br/>
+            <span id="bestLine">—</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="footer">Tip: landscape play • SFX toggle • local high scores</div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/slide.js"></script>
+</body>
+</html>

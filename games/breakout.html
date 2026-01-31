@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Breakout • Retro Arcade</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css" />
+
+</head>
+<body>
+  <div id="rotateOverlay" aria-hidden="true">
+    <div class="box">
+      <h3>Rotate your device</h3>
+      <p>This arcade is designed for <b>landscape</b> play. Please rotate your phone/tablet for the best experience.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>BREAKOUT</h1>
+          <div class="sub">Ball speed • paddle size • patterns ramp up</div>
+        </div>
+      </div>
+      <div class="pill">
+        <a class="btn" href="../index.html">⬅ HOME</a>
+        <label class="toggle" title="Sound effects">
+          <input id="sfxToggle" type="checkbox" />
+          SFX
+        </label>
+      </div>
+    </div>
+
+    
+<div class="card">
+  <div class="hd">
+    <h2>Play</h2>
+    <div class="small">Difficulty ramps as you clear bricks</div>
+  </div>
+  <div class="bd">
+    <div class="row">
+      <label class="small">Start difficulty
+        <select id="diffSel">
+          <option value="0">Easy</option>
+          <option value="1" selected>Medium</option>
+          <option value="2">Hard</option>
+        </select>
+      </label>
+      <button id="startBtn">START / RESTART</button>
+      <button id="pauseBtn">PAUSE</button>
+    </div>
+
+    <div class="hr"></div>
+
+    <div class="game-wrap">
+      <div class="panel">
+        <div class="ph">Breakout</div>
+        <div class="pb">
+          <canvas id="cv" width="640" height="360"></canvas>
+          <div class="small" style="margin-top:10px;">
+            Controls: <span class="kbd">←</span><span class="kbd">→</span> or drag/touch • Launch: <span class="kbd">Space</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="ph">Stats</div>
+        <div class="pb stack">
+          <div class="row small">
+            <div><b>Score:</b> <span id="score">0</span></div>
+            <div><b>Lives:</b> <span id="lives">3</span></div>
+          </div>
+          <div class="row small">
+            <div><b>Level:</b> <span id="level">1</span></div>
+            <div><b>Speed:</b> <span id="speed">1.0×</span></div>
+          </div>
+          <div class="notice">
+            <b>Best:</b> <span id="bestLine">—</span>
+          </div>
+          <div class="notice">
+            Difficulty increases by: faster ball • smaller paddle • trickier brick layouts.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <div class="footer">Tip: landscape play • SFX toggle • local high scores</div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/breakout.js"></script>
+</body>
+</html>

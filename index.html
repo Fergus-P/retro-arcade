@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Retro Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="rotateOverlay" aria-hidden="true">
+    <div class="box">
+      <h3>Rotate your device</h3>
+      <p>This arcade is designed for <b>landscape</b> play. Please rotate your phone/tablet for the best experience.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>RETRO ARCADE</h1>
+          <div class="sub">5 games • simple • 8-bit vibes</div>
+        </div>
+      </div>
+      <div class="pill">
+        <label class="toggle" title="Sound effects">
+          <input id="sfxToggle" type="checkbox" />
+          SFX
+        </label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="hd">
+        <h2>Pick a game</h2>
+        <div class="small">Tip: desktop keyboard works too.</div>
+      </div>
+      <div class="bd">
+        <div class="grid-tiles">
+          <a class="tile" href="games/slide.html">
+            <span class="badge">PUZZLE</span>
+            <h3>Slide Puzzle</h3>
+            <p>Choose a grid size and solve a classic sliding puzzle. Numbers or a couple of retro images.</p>
+            <div class="small">Best is lowest moves/time.</div>
+          </a>
+
+          <a class="tile" href="games/breakout.html">
+            <span class="badge">ARCADE</span>
+            <h3>Breakout</h3>
+            <p>Smash bricks, catch the rhythm. Difficulty ramps: faster ball, smaller paddle, nastier patterns.</p>
+            <div class="small">Best is highest score.</div>
+          </a>
+
+          <a class="tile" href="games/snake.html">
+            <span class="badge">CLASSIC</span>
+            <h3>Snake</h3>
+            <p>Eat pixels, don’t crash. On-screen controls + keyboard. Speed increases as you grow.</p>
+            <div class="small">Best is highest score.</div>
+          </a>
+
+          <a class="tile" href="games/tetris.html">
+            <span class="badge">BLOCKS</span>
+            <h3>Tetris</h3>
+            <p>Classic rotation and scoring with next-piece preview. No hold piece — pure old-school.</p>
+            <div class="small">Best is highest score.</div>
+          </a>
+
+          <a class="tile" href="games/minesweeper.html">
+            <span class="badge">BRAIN</span>
+            <h3>Minesweeper</h3>
+            <p>Easy/Medium/Hard maps: 16×16 / 32×32 / 64×64. Long-press to flag on mobile.</p>
+            <div class="small">Best is fastest time.</div>
+          </a>
+        </div>
+
+        <div class="hr"></div>
+        <div class="notice">
+          <b>All games:</b> local high scores + SFX toggle. Designed for landscape. Everything runs offline once loaded.
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">© Retro Arcade • Built with HTML/CSS/JS • Have fun!</div>
+  </div>
+
+  <script src="js/common.js"></script>
+</body>
+</html>
